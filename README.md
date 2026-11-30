@@ -222,9 +222,9 @@ pip install pandas numpy matplotlib seaborn scikit-learn openpyxl jupyter
 
 ## How to Run the Notebook
 
-1. Download the `Online Retail.xlsx` dataset from the UCI Machine Learning Repository.
-2. Place the dataset in the same directory as the Jupyter Notebook.
-3. Clone or download this repository.
+1. Clone or download this repository.
+2. Download the `Online Retail.xlsx` dataset from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail).
+3. Place the downloaded `Online Retail.xlsx` file inside the repository's `data/` folder.
 4. Install the required dependencies.
 5. Open a terminal in the project directory.
 6. Launch Jupyter Notebook:
@@ -232,6 +232,11 @@ pip install pandas numpy matplotlib seaborn scikit-learn openpyxl jupyter
 ```bash
 jupyter notebook
 ```
+
+7. Open the project notebook.
+8. Run all notebook cells in order, from beginning to end.
+
+Running the notebook will reproduce the data preprocessing, RFM feature construction, target creation, model training, model comparisons, hyperparameter tuning, and final test evaluation workflow.
 
 ---
 
