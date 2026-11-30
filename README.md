@@ -206,22 +206,28 @@ jupyter notebook
 
 Running the notebook will reproduce the data preprocessing, RFM feature construction, target creation, model training, model comparisons, hyperparameter tuning, and final test evaluation workflow.
 
+
 ## References
 
-Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33
+### References Cited in the Research Report
 
-https://archive.ics.uci.edu/dataset/352/online+retail
+- Breiman, L. (2001). Random forests. *Machine Learning, 45*, 5–32.
 
-- Breiman (2001)
-- Chen (2015)
-- Fawcett (2006)
-- Hosmer, Lemeshow, and Sturdivant (2013)
-- Pedregosa et al. (2011)
-- Quinlan (1986)
+- Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33
 
-## Additional literature
-- The arXiv paper is An Exploration of Clustering Algorithms for Customer Segmentation in the UK Retail Market. 
-  accelresearching.com+1
-- The IEEE paper is Multivariate Discretization Based on Evolutionary Cut Points Selection for Classification. 
-  PubMed
-- The Information Sciences paper is EMDID: Evolutionary Multi-objective Discretization for Imbalanced Datasets.
+- Fawcett, T. (2006). An introduction to ROC analysis. *Pattern Recognition Letters, 27*(8), 861–874.
+
+- Hosmer, D. W., Lemeshow, S., & Sturdivant, R. X. (2013). *Applied logistic regression* (3rd ed.). Wiley.
+
+- Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*, 2825–2830.
+
+- Quinlan, J. R. (1986). Induction of decision trees. *Machine Learning, 1*, 81–106.
+
+### Additional Literature
+
+- John, J. M., Shobayo, O., & Ogunleye, B. (2023). An exploration of clustering algorithms for customer segmentation in the UK retail market. *Analytics, 2*(4), 809–823. https://arxiv.org/pdf/2402.04103
+
+- Ramírez-Gallego, S., García, S., Benítez, J. M., & Herrera, F. (2016). Multivariate discretization based on evolutionary cut points selection for classification. *IEEE Transactions on Cybernetics, 46*(3), 595–608. https://doi.org/10.1109/TCYB.2015.2410143
+
+- Tahan, M. H., & Asadi, S. (2018). EMDID: Evolutionary multi-objective discretization for imbalanced datasets. *Information Sciences, 432*, 442–461. https://doi.org/10.1016/j.ins.2017.12.023
+
