@@ -4,6 +4,8 @@
 
 Can Recency, Frequency, and Monetary (RFM) features derived from historical customer transactions predict whether a customer will make another purchase within the next two months?
 
+---
+
 ## Project Overview
 
 This project uses machine learning to predict customer repurchase behavior using real-world online retail transaction data from the UCI Machine Learning Repository.
@@ -13,6 +15,8 @@ The project applies the RFM (Recency, Frequency, and Monetary) framework to cons
 The analysis includes data cleaning, exploratory data analysis, feature construction, model training, model comparison, hyperparameter tuning, validation, and final test evaluation.
 
 The goal is to explore whether historical customer purchasing behavior can provide useful information for predicting future purchases.
+
+---
 
 ## Dataset
 
@@ -26,6 +30,8 @@ The dataset used in this project is the **Online Retail Dataset** from the UCI M
 - **Link:** https://archive.ics.uci.edu/dataset/352/online+retail
 - **DOI:** https://doi.org/10.24432/C5BW33
 
+---
+
 ### How to Obtain the Dataset
 
 1. Visit the [UCI Online Retail dataset page](https://archive.ics.uci.edu/dataset/352/online+retail).
@@ -35,6 +41,8 @@ The dataset used in this project is the **Online Retail Dataset** from the UCI M
 5. Place `Online Retail.xlsx` in the same directory as the Jupyter Notebook.
 
 The dataset is not included in this repository. Users must download it directly from UCI.
+
+---
 
 ## Features and Target Variable
 
@@ -48,12 +56,16 @@ The model uses three customer-level features:
 | Frequency | Number of distinct invoices associated with the customer during the observation period. |
 | Monetary | Total sales value associated with the customer during the observation period. |
 
+---
+
 ### Target Variable
 
 The target variable indicates whether a customer made a purchase during the future prediction period.
 
 - `1` — Customer made a purchase during the prediction period.
 - `0` — Customer did not make a purchase during the prediction period.
+
+---
 
 ### Observation and Prediction Periods
 
@@ -63,6 +75,8 @@ The target variable indicates whether a customer made a purchase during the futu
 | Prediction Period | October 1, 2011 – November 30, 2011 |
 
 RFM features were calculated using the observation period, while the target variable was constructed using transactions from the prediction period.
+
+---
 
 ## Models Used
 
@@ -79,6 +93,8 @@ Used to model nonlinear relationships and decision rules based on customer purch
 ### 3. Random Forest Classifier
 
 Used to combine multiple decision trees and evaluate whether an ensemble model improves predictive performance.
+
+---
 
 ### Model Evaluation
 
@@ -98,6 +114,8 @@ The project also includes:
 - Validation-based model selection
 - Final test evaluation
 
+---
+
 ## Project Workflow
 
 1. Load the Online Retail dataset.
@@ -114,9 +132,13 @@ The project also includes:
 12. Select the final model.
 13. Evaluate the selected model on the test set.
 
+---
+
 ## Final Model Results
 
 The Tuned Random Forest Classifier was selected as the final model based on its validation performance.
+
+---
 
 ### Test Set Performance
 
@@ -132,6 +154,8 @@ The final model achieved a test accuracy of 66.99% and a ROC-AUC of 0.7306.
 
 These results suggest that historical RFM features provide useful predictive information about future customer purchasing behavior, although the model's predictions are not perfect.
 
+---
+
 ## Confusion Matrix
 
 The final model was evaluated on the test set using a classification threshold of 0.50.
@@ -141,6 +165,8 @@ The final model was evaluated on the test set using a classification threshold o
 | Actual No Purchase | 290 | 89 |
 | Actual Purchase | 150 | 195 |
 
+---
+
 ### Interpretation
 
 - **True Negatives (TN): 290** — Customers who did not make a purchase and were correctly predicted not to purchase.
@@ -149,6 +175,8 @@ The final model was evaluated on the test set using a classification threshold o
 - **True Positives (TP): 195** — Customers who made a purchase and were correctly predicted to purchase.
 
 The model correctly classified 485 of the 724 customers in the test set.
+
+---
 
 ## Limitations
 
@@ -160,6 +188,8 @@ The model correctly classified 485 of the 724 customers in the test set.
 - The test results indicate that the model still makes both false-positive and false-negative predictions.
 
 Future improvements could include additional customer features, alternative classification thresholds, probability calibration, gradient boosting models, and evaluation across different time periods.
+
+---
 
 ## Installation
 
@@ -188,6 +218,8 @@ Install the required Python libraries:
 pip install pandas numpy matplotlib seaborn scikit-learn openpyxl jupyter
 ```
 
+---
+
 ## How to Run the Notebook
 
 1. Download the `Online Retail.xlsx` dataset from the UCI Machine Learning Repository.
@@ -201,11 +233,14 @@ pip install pandas numpy matplotlib seaborn scikit-learn openpyxl jupyter
 jupyter notebook
 ```
 
+---
+
 7. Open the project notebook.
 8. Run all notebook cells in order, from beginning to end.
 
 Running the notebook will reproduce the data preprocessing, RFM feature construction, target creation, model training, model comparisons, hyperparameter tuning, and final test evaluation workflow.
 
+---
 
 ## References
 
@@ -222,6 +257,8 @@ Running the notebook will reproduce the data preprocessing, RFM feature construc
 - Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*, 2825–2830.
 
 - Quinlan, J. R. (1986). Induction of decision trees. *Machine Learning, 1*, 81–106.
+
+---
 
 ### Additional Literature
 
