@@ -1,1 +1,9 @@
+These are the libraries used or needed for the notebook's data processing, visualization, modeling, Excel data loading, and notebook execution. 
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+openpyxl
+jupyter
 
