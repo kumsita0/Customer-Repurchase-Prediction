@@ -211,3 +211,17 @@ Running the notebook will reproduce the data preprocessing, RFM feature construc
 Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33
 
 https://archive.ics.uci.edu/dataset/352/online+retail
+
+- Breiman (2001)
+- Chen (2015)
+- Fawcett (2006)
+- Hosmer, Lemeshow, and Sturdivant (2013)
+- Pedregosa et al. (2011)
+- Quinlan (1986)
+
+## Additional literature
+- The arXiv paper is An Exploration of Clustering Algorithms for Customer Segmentation in the UK Retail Market. 
+  accelresearching.com+1
+- The IEEE paper is Multivariate Discretization Based on Evolutionary Cut Points Selection for Classification. 
+  PubMed
+- The Information Sciences paper is EMDID: Evolutionary Multi-objective Discretization for Imbalanced Datasets.
