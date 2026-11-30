@@ -240,13 +240,6 @@ Running the notebook will reproduce the data preprocessing, RFM feature construc
 
 ---
 
-7. Open the project notebook.
-8. Run all notebook cells in order, from beginning to end.
-
-Running the notebook will reproduce the data preprocessing, RFM feature construction, target creation, model training, model comparisons, hyperparameter tuning, and final test evaluation workflow.
-
----
-
 ## References
 
 ### References Cited in the Research Report
