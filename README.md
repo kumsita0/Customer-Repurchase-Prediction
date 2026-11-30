@@ -1,4 +1,4 @@
-# Customer Segmentation and Sales Analysis Using Real-World Online Retail Data
+# Customer Repurchase Prediction Using Real-World Online Retail Data
 
 ## Research Question
 
@@ -18,6 +18,24 @@ The goal is to explore whether historical customer purchasing behavior can provi
 
 ---
 
+## Repository Structure
+
+```text
+Customer-Repurchase-Prediction/
+├── Customer_Segmentation.ipynb
+├── README.md
+├── requirements.txt
+├── data/
+│   └── README.md
+└── results/
+    ├── README.md
+    ├── validation_metrics.png
+    ├── test_confusion_matrix.png
+    └── test_roc_curve.png
+```
+
+---
+
 ## Dataset
 
 ### Source
@@ -30,17 +48,21 @@ The dataset used in this project is the **Online Retail Dataset** from the UCI M
 - **Link:** https://archive.ics.uci.edu/dataset/352/online+retail
 - **DOI:** https://doi.org/10.24432/C5BW33
 
----
-
 ### How to Obtain the Dataset
 
 1. Visit the [UCI Online Retail dataset page](https://archive.ics.uci.edu/dataset/352/online+retail).
 2. Download the dataset.
 3. Extract the downloaded files if necessary.
 4. Locate the Excel file named `Online Retail.xlsx`.
-5. Place `Online Retail.xlsx` in the same directory as the Jupyter Notebook.
+5. Place `Online Retail.xlsx` inside the repository's `data/` folder.
 
 The dataset is not included in this repository. Users must download it directly from UCI.
+
+The expected dataset location is:
+
+```text
+data/Online Retail.xlsx
+```
 
 ---
 
@@ -56,16 +78,12 @@ The model uses three customer-level features:
 | Frequency | Number of distinct invoices associated with the customer during the observation period. |
 | Monetary | Total sales value associated with the customer during the observation period. |
 
----
-
 ### Target Variable
 
 The target variable indicates whether a customer made a purchase during the future prediction period.
 
 - `1` — Customer made a purchase during the prediction period.
 - `0` — Customer did not make a purchase during the prediction period.
-
----
 
 ### Observation and Prediction Periods
 
@@ -80,7 +98,7 @@ RFM features were calculated using the observation period, while the target vari
 
 ## Models Used
 
-Three supervised machine learning classification algorithms were evaluated:
+Three supervised machine learning classification algorithms were evaluated.
 
 ### 1. Logistic Regression
 
@@ -93,8 +111,6 @@ Used to model nonlinear relationships and decision rules based on customer purch
 ### 3. Random Forest Classifier
 
 Used to combine multiple decision trees and evaluate whether an ensemble model improves predictive performance.
-
----
 
 ### Model Evaluation
 
@@ -124,12 +140,12 @@ The project also includes:
 4. Perform exploratory data analysis.
 5. Construct customer-level RFM features.
 6. Create the future purchase target variable.
-7. Split the data into training, validation, and test sets.
+7. Split the data into training, validation, and test sets using a stratified 60/20/20 split.
 8. Train baseline Logistic Regression, Decision Tree, and Random Forest models.
 9. Evaluate baseline performance.
 10. Perform five-fold stratified cross-validation and hyperparameter tuning.
 11. Compare tuned models using validation metrics.
-12. Select the final model.
+12. Select the final model based on validation performance.
 13. Evaluate the selected model on the test set.
 
 ---
@@ -137,8 +153,6 @@ The project also includes:
 ## Final Model Results
 
 The Tuned Random Forest Classifier was selected as the final model based on its validation performance.
-
----
 
 ### Test Set Performance
 
@@ -152,7 +166,7 @@ The Tuned Random Forest Classifier was selected as the final model based on its 
 
 The final model achieved a test accuracy of 66.99% and a ROC-AUC of 0.7306.
 
-These results suggest that historical RFM features provide useful predictive information about future customer purchasing behavior, although the model's predictions are not perfect.
+These results suggest that historical RFM features provide useful predictive information about future customer purchasing behavior. The ROC-AUC indicates that the model demonstrates some ability to distinguish between customers who repurchased and those who did not during the prediction period. However, the results also indicate that predictive performance could be improved.
 
 ---
 
@@ -165,8 +179,6 @@ The final model was evaluated on the test set using a classification threshold o
 | Actual No Purchase | 290 | 89 |
 | Actual Purchase | 150 | 195 |
 
----
-
 ### Interpretation
 
 - **True Negatives (TN): 290** — Customers who did not make a purchase and were correctly predicted not to purchase.
@@ -175,6 +187,30 @@ The final model was evaluated on the test set using a classification threshold o
 - **True Positives (TP): 195** — Customers who made a purchase and were correctly predicted to purchase.
 
 The model correctly classified 485 of the 724 customers in the test set.
+
+---
+
+## Visual Results
+
+### Validation Model Comparison
+
+The following figure compares the validation performance of the original and tuned classification models using Accuracy, Precision, Recall, F1-score, and ROC-AUC.
+
+![Validation model comparison](results/validation_metrics.png)
+
+### Final Test Confusion Matrix
+
+The confusion matrix illustrates the final model's predictions on the held-out test dataset.
+
+![Test confusion matrix](results/test_confusion_matrix.png)
+
+### Final Test ROC Curve
+
+The ROC curve shows the model's ability to distinguish between customers who purchased and those who did not during the prediction period.
+
+**Test ROC-AUC: 0.7306**
+
+![Test ROC curve](results/test_roc_curve.png)
 
 ---
 
@@ -215,7 +251,7 @@ cd Customer-Repurchase-Prediction
 Install the required Python libraries:
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn openpyxl jupyter
+pip install -r requirements.txt
 ```
 
 ---
@@ -256,13 +292,10 @@ Running the notebook will reproduce the data preprocessing, RFM feature construc
 
 - Quinlan, J. R. (1986). Induction of decision trees. *Machine Learning, 1*, 81–106.
 
----
-
 ### Additional Literature
 
-- John, J. M., Shobayo, O., & Ogunleye, B. (2023). An exploration of clustering algorithms for customer segmentation in the UK retail market. *Analytics, 2*(4), 809–823. https://arxiv.org/pdf/2402.04103
+- John, J. M., Shobayo, O., & Ogunleye, B. (2023). An exploration of clustering algorithms for customer segmentation in the UK retail market. *Analytics, 2*(4), 809–823. https://doi.org/10.3390/analytics2040042
 
 - Ramírez-Gallego, S., García, S., Benítez, J. M., & Herrera, F. (2016). Multivariate discretization based on evolutionary cut points selection for classification. *IEEE Transactions on Cybernetics, 46*(3), 595–608. https://doi.org/10.1109/TCYB.2015.2410143
 
 - Tahan, M. H., & Asadi, S. (2018). EMDID: Evolutionary multi-objective discretization for imbalanced datasets. *Information Sciences, 432*, 442–461. https://doi.org/10.1016/j.ins.2017.12.023
-
